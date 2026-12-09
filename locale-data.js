@@ -2635,6 +2635,8 @@ window.PORTFOLIO_TRANSLATIONS.push(...[
   ["Between January and May 2023, 47% fewer people on the bench and 72% lower bench cost. About 82% were reallocated internally.", "Entre janeiro e maio de 2023, 47% menos pessoas no bench e custo do bench 72% menor. Cerca de 82% foram realocadas internamente."],
   ["In 2026, I returned to this project with today’s tools, which didn’t exist at the time. Starting from the Figma I already had, I built this working version with Claude Code in 2 hours.", "Em 2026, voltei a este projeto com as ferramentas de hoje, que não existiam na época. Parti do Figma que eu já tinha e, com o Claude Code em 2h, construí esta versão funcional."],
   ["Explore the working version", "Explorar a versão funcional"],
+  ["Open the Storybook", "Abrir o Storybook"],
+  ["The Storybook documents every screen and state, with journey maps for each profile.", "O Storybook documenta cada tela e estado, com mapas de jornada para cada perfil."],
   ["See the screens", "Ver as telas"],
   ["Product Designer & Product Owner", "Product Designer & Product Owner"],
   ["GFT Brasil · Staffing, HR and engineering", "GFT Brasil · Staffing, RH e engenharia"],

@@ -1,0 +1,743 @@
+{
+  "v": 0,
+  "components": {
+    "jornadas-colaborador": {
+      "id": "jornadas-colaborador",
+      "path": "./src/staffing/jornadas/Colaborador.stories.tsx",
+      "name": "Colaborador",
+      "jsDocTags": {},
+      "error": {
+        "name": "No component found",
+        "message": "We could not detect the component from your story file. Specify meta.component.\nsrc/staffing/jornadas/Colaborador.stories.tsx: (2:0)\n> 2 | export default { title: 'Jornadas/Colaborador', id: 'jornadas-colaborador', tags: ['kind:map', '!autodocs', '!test'] };\n    | ^\n\n./src/staffing/jornadas/Colaborador.stories.tsx:\n// O status da própria pessoa, no celular (design/journeys/colaborador.json), drawn by the design kit.\nexport default { title: 'Jornadas/Colaborador', id: 'jornadas-colaborador', tags: ['kind:map', '!autodocs', '!test'] };\n// the same name as the title, so the side menu shows one entry, not a folder\nexport const Mapa = { name: 'Colaborador', tags: ['journey:colaborador'], render: () => null };\n"
+      },
+      "stories": [
+        {
+          "id": "jornadas-colaborador--mapa",
+          "name": "Colaborador",
+          "snippet": "const Mapa = () => null;"
+        }
+      ]
+    },
+    "jornadas-gestor": {
+      "id": "jornadas-gestor",
+      "path": "./src/staffing/jornadas/Gestor.stories.tsx",
+      "name": "Gestor",
+      "jsDocTags": {},
+      "error": {
+        "name": "No component found",
+        "message": "We could not detect the component from your story file. Specify meta.component.\nsrc/staffing/jornadas/Gestor.stories.tsx: (2:0)\n> 2 | export default { title: 'Jornadas/Gestor', id: 'jornadas-gestor', tags: ['kind:map', '!autodocs', '!test'] };\n    | ^\n\n./src/staffing/jornadas/Gestor.stories.tsx:\n// Da requisição de liberação à alocação, com as renovações (design/journeys/gestor.json), drawn by the design kit.\nexport default { title: 'Jornadas/Gestor', id: 'jornadas-gestor', tags: ['kind:map', '!autodocs', '!test'] };\n// the same name as the title, so the side menu shows one entry, not a folder\nexport const Mapa = { name: 'Gestor', tags: ['journey:gestor'], render: () => null };\n"
+      },
+      "stories": [
+        {
+          "id": "jornadas-gestor--mapa",
+          "name": "Gestor",
+          "snippet": "const Mapa = () => null;"
+        }
+      ]
+    },
+    "jornadas-gft-staffing": {
+      "id": "jornadas-gft-staffing",
+      "path": "./src/staffing/jornadas/GftStaffing.stories.tsx",
+      "name": "GFTStaffing",
+      "jsDocTags": {},
+      "error": {
+        "name": "No component found",
+        "message": "We could not detect the component from your story file. Specify meta.component.\nsrc/staffing/jornadas/GftStaffing.stories.tsx: (2:0)\n> 2 | export default { title: 'Jornadas/GFT Staffing', id: 'jornadas-gft-staffing', tags: ['kind:map', '!autodocs', '!test'] };\n    | ^\n\n./src/staffing/jornadas/GftStaffing.stories.tsx:\n// O sistema inteiro: os quatro perfis e como o trabalho passa de um para o outro (design/journeys/gft-staffing.json), drawn by the design kit.\nexport default { title: 'Jornadas/GFT Staffing', id: 'jornadas-gft-staffing', tags: ['kind:map', '!autodocs', '!test'] };\n// the same name as the title, so the side menu shows one entry, not a folder\nexport const Mapa = { name: 'GFT Staffing', tags: ['journey:gft-staffing'], render: () => null };\n"
+      },
+      "stories": [
+        {
+          "id": "jornadas-gft-staffing--mapa",
+          "name": "GFT Staffing",
+          "snippet": "const Mapa = () => null;"
+        }
+      ]
+    },
+    "jornadas-lideranca": {
+      "id": "jornadas-lideranca",
+      "path": "./src/staffing/jornadas/Lideranca.stories.tsx",
+      "name": "Liderança",
+      "jsDocTags": {},
+      "error": {
+        "name": "No component found",
+        "message": "We could not detect the component from your story file. Specify meta.component.\nsrc/staffing/jornadas/Lideranca.stories.tsx: (2:0)\n> 2 | export default { title: 'Jornadas/Liderança', id: 'jornadas-lideranca', tags: ['kind:map', '!autodocs', '!test'] };\n    | ^\n\n./src/staffing/jornadas/Lideranca.stories.tsx:\n// Os indicadores de custo e prazo (design/journeys/lideranca.json), drawn by the design kit.\nexport default { title: 'Jornadas/Liderança', id: 'jornadas-lideranca', tags: ['kind:map', '!autodocs', '!test'] };\n// the same name as the title, so the side menu shows one entry, not a folder\nexport const Mapa = { name: 'Liderança', tags: ['journey:lideranca'], render: () => null };\n"
+      },
+      "stories": [
+        {
+          "id": "jornadas-lideranca--mapa",
+          "name": "Liderança",
+          "snippet": "const Mapa = () => null;"
+        }
+      ]
+    },
+    "jornadas-staffing": {
+      "id": "jornadas-staffing",
+      "path": "./src/staffing/jornadas/Staffing.stories.tsx",
+      "name": "Staffing",
+      "jsDocTags": {},
+      "error": {
+        "name": "No component found",
+        "message": "We could not detect the component from your story file. Specify meta.component.\nsrc/staffing/jornadas/Staffing.stories.tsx: (2:0)\n> 2 | export default { title: 'Jornadas/Staffing', id: 'jornadas-staffing', tags: ['kind:map', '!autodocs', '!test'] };\n    | ^\n\n./src/staffing/jornadas/Staffing.stories.tsx:\n// A análise das requisições recebidas (design/journeys/staffing.json), drawn by the design kit.\nexport default { title: 'Jornadas/Staffing', id: 'jornadas-staffing', tags: ['kind:map', '!autodocs', '!test'] };\n// the same name as the title, so the side menu shows one entry, not a folder\nexport const Mapa = { name: 'Staffing', tags: ['journey:staffing'], render: () => null };\n"
+      },
+      "stories": [
+        {
+          "id": "jornadas-staffing--mapa",
+          "name": "Staffing",
+          "snippet": "const Mapa = () => null;"
+        }
+      ]
+    },
+    "gestor-afastados": {
+      "id": "gestor-afastados",
+      "path": "./src/staffing/screens/Afastados.stories.tsx",
+      "name": "Afastados",
+      "jsDocTags": {},
+      "reactDocgen": {
+        "description": "",
+        "methods": [],
+        "displayName": "Afastados",
+        "definedInFile": "src/staffing/screens/Afastados.tsx",
+        "actualName": "Afastados",
+        "exportName": "Afastados"
+      },
+      "stories": [
+        {
+          "id": "gestor-afastados--padrao",
+          "name": "Padrão",
+          "snippet": "const Padrao = () => <Afastados />;"
+        }
+      ],
+      "import": "import { Afastados } from './Afastados';"
+    },
+    "gestor-alocados": {
+      "id": "gestor-alocados",
+      "path": "./src/staffing/screens/Alocados.stories.tsx",
+      "name": "Alocados",
+      "jsDocTags": {},
+      "reactDocgen": {
+        "description": "",
+        "methods": [],
+        "displayName": "Alocados",
+        "definedInFile": "src/staffing/screens/Alocados.tsx",
+        "actualName": "Alocados",
+        "exportName": "Alocados"
+      },
+      "stories": [
+        {
+          "id": "gestor-alocados--padrao",
+          "name": "Padrão",
+          "snippet": "const Padrao = () => <Alocados />;"
+        }
+      ],
+      "import": "import { Alocados } from './Alocados';"
+    },
+    "gestor-caixa": {
+      "id": "gestor-caixa",
+      "path": "./src/staffing/screens/Caixa.stories.tsx",
+      "name": "Caixa",
+      "jsDocTags": {},
+      "reactDocgen": {
+        "description": "",
+        "methods": [],
+        "displayName": "Caixa",
+        "definedInFile": "src/staffing/screens/Caixa.tsx",
+        "actualName": "Caixa",
+        "exportName": "Caixa",
+        "props": {
+          "itens": {
+            "required": false,
+            "tsType": {
+              "name": "Array",
+              "elements": [
+                {
+                  "name": "union",
+                  "raw": "'reserva' | 'renovacao' | 'corrigir' | 'motivo'",
+                  "elements": [
+                    {
+                      "name": "literal",
+                      "value": "'reserva'"
+                    },
+                    {
+                      "name": "literal",
+                      "value": "'renovacao'"
+                    },
+                    {
+                      "name": "literal",
+                      "value": "'corrigir'"
+                    },
+                    {
+                      "name": "literal",
+                      "value": "'motivo'"
+                    }
+                  ]
+                }
+              ],
+              "raw": "ItemCaixa[]"
+            },
+            "description": "The items waiting for an answer, most urgent first.",
+            "defaultValue": {
+              "value": "['reserva', 'renovacao', 'corrigir', 'motivo']",
+              "computed": false
+            }
+          }
+        }
+      },
+      "stories": [
+        {
+          "id": "gestor-caixa--padrao",
+          "name": "Padrão",
+          "snippet": "const Padrao = () => <Caixa />;"
+        },
+        {
+          "id": "gestor-caixa--vazia",
+          "name": "Vazia",
+          "snippet": "const Vazia = () => <Caixa itens={[]} />;"
+        }
+      ],
+      "import": "import { Caixa } from './Caixa';"
+    },
+    "colaborador-status": {
+      "id": "colaborador-status",
+      "path": "./src/staffing/screens/Colaborador.stories.tsx",
+      "name": "Colaborador",
+      "jsDocTags": {},
+      "reactDocgen": {
+        "description": "",
+        "methods": [],
+        "displayName": "Colaborador",
+        "definedInFile": "src/staffing/screens/Colaborador.tsx",
+        "actualName": "Colaborador",
+        "exportName": "Colaborador"
+      },
+      "stories": [
+        {
+          "id": "colaborador-status--padrao",
+          "name": "Padrão",
+          "snippet": "const Padrao = () => <Colaborador />;"
+        }
+      ],
+      "import": "import { Colaborador } from './Colaborador';"
+    },
+    "gestor-disponiveis": {
+      "id": "gestor-disponiveis",
+      "path": "./src/staffing/screens/Disponiveis.stories.tsx",
+      "name": "Disponiveis",
+      "jsDocTags": {},
+      "reactDocgen": {
+        "description": "",
+        "methods": [],
+        "displayName": "Disponiveis",
+        "definedInFile": "src/staffing/screens/Disponiveis.tsx",
+        "actualName": "Disponiveis",
+        "exportName": "Disponiveis",
+        "props": {
+          "pessoas": {
+            "required": false,
+            "tsType": {
+              "name": "Array",
+              "elements": [
+                {
+                  "name": "Pessoa"
+                }
+              ],
+              "raw": "Pessoa[]"
+            },
+            "description": "The people in the list (a sample of the 41)."
+          },
+          "aba": {
+            "required": false,
+            "tsType": {
+              "name": "union",
+              "raw": "'todas' | 'sem' | 'prop' | 'res'",
+              "elements": [
+                {
+                  "name": "literal",
+                  "value": "'todas'"
+                },
+                {
+                  "name": "literal",
+                  "value": "'sem'"
+                },
+                {
+                  "name": "literal",
+                  "value": "'prop'"
+                },
+                {
+                  "name": "literal",
+                  "value": "'res'"
+                }
+              ]
+            },
+            "description": "The situation tab that is selected."
+          },
+          "destaques": {
+            "required": false,
+            "tsType": {
+              "name": "Array",
+              "elements": [
+                {
+                  "name": "union",
+                  "raw": "'novo' | 'fora'",
+                  "elements": [
+                    {
+                      "name": "literal",
+                      "value": "'novo'"
+                    },
+                    {
+                      "name": "literal",
+                      "value": "'fora'"
+                    }
+                  ]
+                }
+              ],
+              "raw": "Destaque[]"
+            },
+            "description": "The highlights that are on."
+          },
+          "chips": {
+            "required": false,
+            "tsType": {
+              "name": "Array",
+              "elements": [
+                {
+                  "name": "string"
+                }
+              ],
+              "raw": "string[]"
+            },
+            "description": "The filters shown as chips."
+          },
+          "filtrosAbertos": {
+            "required": false,
+            "tsType": {
+              "name": "boolean"
+            },
+            "description": "The filters panel is open."
+          }
+        }
+      },
+      "stories": [
+        {
+          "id": "gestor-disponiveis--padrao",
+          "name": "Padrão",
+          "snippet": "const Padrao = () => <Disponiveis />;"
+        },
+        {
+          "id": "gestor-disponiveis--filtros-abertos",
+          "name": "Filtros abertos",
+          "snippet": "const FiltrosAbertos = () => <Disponiveis filtrosAbertos />;"
+        },
+        {
+          "id": "gestor-disponiveis--reservadas",
+          "name": "Reservadas",
+          "snippet": "const Reservadas = () => <Disponiveis aba=\"res\" />;"
+        },
+        {
+          "id": "gestor-disponiveis--sem-resultado",
+          "name": "Sem resultado",
+          "snippet": "const SemResultado = () => <Disponiveis aba=\"res\" destaques={['novo']} />;"
+        }
+      ],
+      "import": "import { Disponiveis } from './Disponiveis';"
+    },
+    "gestor-encerradas": {
+      "id": "gestor-encerradas",
+      "path": "./src/staffing/screens/Encerradas.stories.tsx",
+      "name": "Encerradas",
+      "jsDocTags": {},
+      "reactDocgen": {
+        "description": "",
+        "methods": [],
+        "displayName": "Encerradas",
+        "definedInFile": "src/staffing/screens/Encerradas.tsx",
+        "actualName": "Encerradas",
+        "exportName": "Encerradas"
+      },
+      "stories": [
+        {
+          "id": "gestor-encerradas--padrao",
+          "name": "Padrão",
+          "snippet": "const Padrao = () => <Encerradas />;"
+        }
+      ],
+      "import": "import { Encerradas } from './Encerradas';"
+    },
+    "gestor-enviados": {
+      "id": "gestor-enviados",
+      "path": "./src/staffing/screens/Enviados.stories.tsx",
+      "name": "Enviados",
+      "jsDocTags": {},
+      "reactDocgen": {
+        "description": "",
+        "methods": [],
+        "displayName": "Enviados",
+        "definedInFile": "src/staffing/screens/Enviados.tsx",
+        "actualName": "Enviados",
+        "exportName": "Enviados",
+        "props": {
+          "selecionado": {
+            "required": false,
+            "tsType": {
+              "name": "union",
+              "raw": "'igor' | 'bruno' | 'aline'",
+              "elements": [
+                {
+                  "name": "literal",
+                  "value": "'igor'"
+                },
+                {
+                  "name": "literal",
+                  "value": "'bruno'"
+                },
+                {
+                  "name": "literal",
+                  "value": "'aline'"
+                }
+              ]
+            },
+            "description": "The request shown in the detail card."
+          },
+          "corrigido": {
+            "required": false,
+            "tsType": {
+              "name": "boolean"
+            },
+            "description": "Igor's request was already corrected and sent again."
+          },
+          "corrigindo": {
+            "required": false,
+            "tsType": {
+              "name": "boolean"
+            },
+            "description": "Opens with the \"correct the request\" dialog, as when coming from \"Precisa de você\"."
+          }
+        }
+      },
+      "stories": [
+        {
+          "id": "gestor-enviados--padrao",
+          "name": "Falta informação",
+          "snippet": "const Padrao = () => <Enviados />;"
+        },
+        {
+          "id": "gestor-enviados--em-analise",
+          "name": "Em análise",
+          "snippet": "const EmAnalise = () => <Enviados selecionado=\"bruno\" />;"
+        },
+        {
+          "id": "gestor-enviados--recusada",
+          "name": "Recusada",
+          "snippet": "const Recusada = () => <Enviados selecionado=\"aline\" />;"
+        },
+        {
+          "id": "gestor-enviados--corrigindo",
+          "name": "Corrigindo",
+          "snippet": "const Corrigindo = () => <Enviados corrigindo />;"
+        },
+        {
+          "id": "gestor-enviados--reenviada",
+          "name": "Reenviada",
+          "snippet": "const Reenviada = () => <Enviados corrigido />;"
+        }
+      ],
+      "import": "import { Enviados } from './Enviados';"
+    },
+    "gestor-internos": {
+      "id": "gestor-internos",
+      "path": "./src/staffing/screens/Internos.stories.tsx",
+      "name": "Internos",
+      "jsDocTags": {},
+      "reactDocgen": {
+        "description": "",
+        "methods": [],
+        "displayName": "Internos",
+        "definedInFile": "src/staffing/screens/Internos.tsx",
+        "actualName": "Internos",
+        "exportName": "Internos"
+      },
+      "stories": [
+        {
+          "id": "gestor-internos--padrao",
+          "name": "Padrão",
+          "snippet": "const Padrao = () => <Internos />;"
+        }
+      ],
+      "import": "import { Internos } from './Internos';"
+    },
+    "gestor-liberacao": {
+      "id": "gestor-liberacao",
+      "path": "./src/staffing/screens/Liberacao.stories.tsx",
+      "name": "Liberacao",
+      "jsDocTags": {},
+      "reactDocgen": {
+        "description": "",
+        "methods": [],
+        "displayName": "Liberacao",
+        "definedInFile": "src/staffing/screens/Liberacao.tsx",
+        "actualName": "Liberacao",
+        "exportName": "Liberacao",
+        "props": {
+          "pessoa": {
+            "required": false,
+            "tsType": {
+              "name": "string"
+            },
+            "description": "The person being released, as picked from the list: \"Gustavo Reis · GURE · Dev Java · Nível 5\"."
+          },
+          "nota": {
+            "required": false,
+            "tsType": {
+              "name": "number"
+            },
+            "description": "The overall grade, 1 to 5."
+          },
+          "erro": {
+            "required": false,
+            "tsType": {
+              "name": "boolean"
+            },
+            "description": "\"Enviar\" was pressed without picking the person."
+          }
+        }
+      },
+      "stories": [
+        {
+          "id": "gestor-liberacao--padrao",
+          "name": "Em branco",
+          "snippet": "const Padrao = () => <Liberacao />;"
+        },
+        {
+          "id": "gestor-liberacao--pessoa-escolhida",
+          "name": "Pessoa escolhida",
+          "snippet": "const PessoaEscolhida = () => (\n  <Liberacao pessoa=\"Gustavo Reis · GURE · Dev Java · Nível 5\" />\n);"
+        },
+        {
+          "id": "gestor-liberacao--nota-baixa",
+          "name": "Nota baixa",
+          "snippet": "const NotaBaixa = () => (\n  <Liberacao pessoa=\"Gustavo Reis · GURE · Dev Java · Nível 5\" nota={2} />\n);"
+        },
+        {
+          "id": "gestor-liberacao--star-abaixo",
+          "name": "STAR abaixo do mínimo",
+          "snippet": "const StarAbaixo = () => (\n  <Liberacao pessoa=\"Pedro Paiva · PEPA · DevOps · Nível 5\" />\n);"
+        },
+        {
+          "id": "gestor-liberacao--sem-pessoa",
+          "name": "Erro: sem pessoa",
+          "snippet": "const SemPessoa = () => <Liberacao erro />;"
+        }
+      ],
+      "import": "import { Liberacao } from './Liberacao';"
+    },
+    "lideranca-indicadores": {
+      "id": "lideranca-indicadores",
+      "path": "./src/staffing/screens/Lideranca.stories.tsx",
+      "name": "Lideranca",
+      "jsDocTags": {},
+      "reactDocgen": {
+        "description": "",
+        "methods": [],
+        "displayName": "Lideranca",
+        "definedInFile": "src/staffing/screens/Lideranca.tsx",
+        "actualName": "Lideranca",
+        "exportName": "Lideranca"
+      },
+      "stories": [
+        {
+          "id": "lideranca-indicadores--padrao",
+          "name": "Padrão",
+          "snippet": "const Padrao = () => <Lideranca />;"
+        }
+      ],
+      "import": "import { Lideranca } from './Lideranca';"
+    },
+    "gestor-perfil": {
+      "id": "gestor-perfil",
+      "path": "./src/staffing/screens/Perfil.stories.tsx",
+      "name": "Perfil",
+      "jsDocTags": {},
+      "reactDocgen": {
+        "description": "",
+        "methods": [],
+        "displayName": "Perfil",
+        "definedInFile": "src/staffing/screens/Perfil.tsx",
+        "actualName": "Perfil",
+        "exportName": "Perfil",
+        "props": {
+          "alocado": {
+            "required": false,
+            "tsType": {
+              "name": "boolean"
+            },
+            "description": "The allocation is already confirmed."
+          }
+        }
+      },
+      "stories": [
+        {
+          "id": "gestor-perfil--padrao",
+          "name": "Sua reserva",
+          "snippet": "const Padrao = () => <Perfil />;"
+        },
+        {
+          "id": "gestor-perfil--alocacao-confirmada",
+          "name": "Alocação confirmada",
+          "snippet": "const AlocacaoConfirmada = () => <Perfil alocado />;"
+        }
+      ],
+      "import": "import { Perfil } from './Perfil';"
+    },
+    "gestor-renovacao": {
+      "id": "gestor-renovacao",
+      "path": "./src/staffing/screens/Renovacao.stories.tsx",
+      "name": "Renovacao",
+      "jsDocTags": {},
+      "reactDocgen": {
+        "description": "",
+        "methods": [],
+        "displayName": "Renovacao",
+        "definedInFile": "src/staffing/screens/Renovacao.tsx",
+        "actualName": "Renovacao",
+        "exportName": "Renovacao",
+        "props": {
+          "renovando": {
+            "required": false,
+            "tsType": {
+              "name": "string"
+            },
+            "description": "Opens the renewal panel for this person, as when coming from \"Precisa de você\"."
+          }
+        }
+      },
+      "stories": [
+        {
+          "id": "gestor-renovacao--padrao",
+          "name": "Padrão",
+          "snippet": "const Padrao = () => <Renovacao />;"
+        },
+        {
+          "id": "gestor-renovacao--renovando",
+          "name": "Renovando",
+          "snippet": "const Renovando = () => <Renovacao renovando=\"Camila Torres\" />;"
+        }
+      ],
+      "import": "import { Renovacao } from './Renovacao';"
+    },
+    "gestor-renovados": {
+      "id": "gestor-renovados",
+      "path": "./src/staffing/screens/Renovados.stories.tsx",
+      "name": "Renovados",
+      "jsDocTags": {},
+      "reactDocgen": {
+        "description": "",
+        "methods": [],
+        "displayName": "Renovados",
+        "definedInFile": "src/staffing/screens/Renovados.tsx",
+        "actualName": "Renovados",
+        "exportName": "Renovados"
+      },
+      "stories": [
+        {
+          "id": "gestor-renovados--padrao",
+          "name": "Padrão",
+          "snippet": "const Padrao = () => <Renovados />;"
+        }
+      ],
+      "import": "import { Renovados } from './Renovados';"
+    },
+    "gestor-reservas": {
+      "id": "gestor-reservas",
+      "path": "./src/staffing/screens/Reservas.stories.tsx",
+      "name": "Reservas",
+      "jsDocTags": {},
+      "reactDocgen": {
+        "description": "",
+        "methods": [],
+        "displayName": "Reservas",
+        "definedInFile": "src/staffing/screens/Reservas.tsx",
+        "actualName": "Reservas",
+        "exportName": "Reservas",
+        "props": {
+          "vista": {
+            "required": false,
+            "tsType": {
+              "name": "union",
+              "raw": "'minhas' | 'todas'",
+              "elements": [
+                {
+                  "name": "literal",
+                  "value": "'minhas'"
+                },
+                {
+                  "name": "literal",
+                  "value": "'todas'"
+                }
+              ]
+            },
+            "description": "Only yours, or the reservations of every manager."
+          }
+        }
+      },
+      "stories": [
+        {
+          "id": "gestor-reservas--minhas",
+          "name": "Minhas",
+          "snippet": "const Minhas = () => <Reservas />;"
+        },
+        {
+          "id": "gestor-reservas--todas",
+          "name": "Todas as reservas",
+          "snippet": "const Todas = () => <Reservas vista=\"todas\" />;"
+        }
+      ],
+      "import": "import { Reservas } from './Reservas';"
+    },
+    "staffing-triagem": {
+      "id": "staffing-triagem",
+      "path": "./src/staffing/screens/Triagem.stories.tsx",
+      "name": "Triagem",
+      "jsDocTags": {},
+      "reactDocgen": {
+        "description": "",
+        "methods": [],
+        "displayName": "Triagem",
+        "definedInFile": "src/staffing/screens/Triagem.tsx",
+        "actualName": "Triagem",
+        "exportName": "Triagem"
+      },
+      "stories": [
+        {
+          "id": "staffing-triagem--padrao",
+          "name": "Padrão",
+          "snippet": "const Padrao = () => <Triagem />;"
+        }
+      ],
+      "import": "import { Triagem } from './Triagem';"
+    },
+    "gestor-vagas": {
+      "id": "gestor-vagas",
+      "path": "./src/staffing/screens/Vagas.stories.tsx",
+      "name": "Vagas",
+      "jsDocTags": {},
+      "reactDocgen": {
+        "description": "",
+        "methods": [],
+        "displayName": "Vagas",
+        "definedInFile": "src/staffing/screens/Vagas.tsx",
+        "actualName": "Vagas",
+        "exportName": "Vagas"
+      },
+      "stories": [
+        {
+          "id": "gestor-vagas--padrao",
+          "name": "Padrão",
+          "snippet": "const Padrao = () => <Vagas />;"
+        }
+      ],
+      "import": "import { Vagas } from './Vagas';"
+    }
+  },
+  "meta": {
+    "docgen": "react-docgen",
+    "durationMs": 835
+  }
+}

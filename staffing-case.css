@@ -391,3 +391,5 @@ h1,h2{font-weight:500}
 .product-glossary dt{font-size:18px;font-weight:600;line-height:1.4;color:#001326;margin-bottom:8px}
 .product-glossary dd{font-size:16px;line-height:1.6;color:#4d535a;margin:0}
 @media(max-width:767px){.product-glossary{grid-template-columns:1fr;gap:24px}}
+
+.prototype-links{display:flex;flex-wrap:wrap;gap:12px;flex-shrink:0}
