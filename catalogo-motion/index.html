@@ -51,6 +51,7 @@ return g._w[u].apply(this,arguments)}),g("init",{env:{orgId:o,host:e,script:t}})
 <title>Catálogo de motion</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800&family=Caveat:wght@500;700&family=Playfair+Display:ital,wght@0,800;1,800&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@400;500&family=Mona+Sans:wdth,wght@75..125,500..900&family=Fraunces:wght@600&family=Geist+Mono:wght@400;700&family=Manrope:wght@800&family=Anton&display=swap">
 <style>
 /* Layout: uma faixa por cena — prévia ao vivo + prompt, e abaixo a régua de quadros-chave */
@@ -557,11 +558,14 @@ const PLAIN={
    arrs.forEach((a,i)=>{const p=out(prog(t,S[i]+.6,.6));q(a,'.sh').style.transform=`scaleX(${p})`;q(a,'.hd').style.opacity=p>.85?1:0});ck.style.transform=`scale(${popS(t,4.5,.5)})`}}}};
 const FOLD=(pr)=>{const tg=el('button','more','Ver prompt completo');tg.type='button';let open=false;const set=()=>{const long=pr.textContent.length>320;tg.hidden=!long;pr.classList.toggle('fold',long&&!open);tg.textContent=open?'Recolher':'Ver prompt completo';tg.setAttribute('aria-expanded',String(open))};tg.addEventListener('click',()=>{open=!open;set()});set();return{tg,set}};
 const UI=[];
+/* Prévias sob demanda: cada exemplo só é montado e animado quando está na tela (ou quase). */
+const LZ=new Map(),LZIO=new IntersectionObserver(es=>es.forEach(e=>{const l=LZ.get(e.target);l.on=e.isIntersecting;if(l.on&&!playing&&!l.fn)l.upd(l.sc.dur*.999)}),{rootMargin:'250px 0px'});
+const lazy=(st,sc,vis)=>{const l={sc,bar:null,lab:null,on:false,fn:null,upd(t){(l.fn||(l.fn=sc.build(st)))(t)}};if(vis)l.vis=vis;LZ.set(st,l);LZIO.observe(st);return l};
 const BIGT={"Abertura de impacto": "texto", "Número que explode": "graficos", "Palavras no beat": "texto", "Forma com rastro": "formas", "Câmera no fluxo": "graficos"},lives=[];
 scenes.forEach((sc,n)=>{const pl=PLAIN[sc.title];const tab=BIGT[sc.title],CATN={texto:'Texto',graficos:'Gráficos e dados',formas:'Formas e ícones'};
   const c=el('article','xcard'),st=el('div','stage '+sc.ratio),stP=el('div','stage '+pl.ratio);stP.hidden=true;
   st.setAttribute('role','img');st.setAttribute('aria-label','Prévia animada: '+sc.title);stP.setAttribute('role','img');stP.setAttribute('aria-label','Prévia animada: '+sc.title);
-  const upd=sc.build(st),updP=pl.build(stP);c.dataset.t=sc.title;
+  c.dataset.t=sc.title;
   const hd=el('div','xhead'),dc=el('span','chip',Math.round(sc.dur)+' s');hd.append(el('h3',null,LBLF(sc.title)),dc);
   const tags=el('div','chips');tags.appendChild(el('span','chip catc',CATN[tab]||''));
   const proxy={title:sc.title,get dur(){return REEL?sc.dur:pl.dur},cat:CATN[tab]||'',ratio:sc.ratio,get prompt(){return bigPrompt(sc,pl)}};
@@ -573,7 +577,7 @@ scenes.forEach((sc,n)=>{const pl=PLAIN[sc.title];const tab=BIGT[sc.title],CATN={
   const vb=el('button','more','Ver prompt');vb.type='button';vb.addEventListener('click',()=>PDR.open(proxy));
   const acts=el('div','pacts');acts.append(cp,vb);c.append(st,stP,hd,tags,pr,acts);
   document.getElementById('grid-'+tab).appendChild(c);
-  lives.push({sc,upd,bar:null,lab:null,vis:()=>REEL},{sc:pl,upd:updP,bar:null,lab:null,vis:()=>!REEL});
+  lives.push(lazy(st,sc,()=>REEL),lazy(stP,pl,()=>!REEL));
   UI.push(()=>{st.hidden=!REEL;stP.hidden=REEL;pr.textContent=bigPrompt(sc,pl);dc.textContent=Math.round(proxy.dur)+' s';if(typeof PDR!=='undefined'&&PDR.sc===proxy)PDR.fill()});
 });
 
@@ -742,13 +746,13 @@ dcp.addEventListener('click',()=>{const done=()=>{dcp.textContent='Copiado';setT
 return D})();
 function grid(list,gid){const xg=document.getElementById(gid);
 list.forEach((sc,n)=>{const c=el('article','xcard'+(sc.ratio==='r916'?' xv':'')),st=el('div','stage '+(sc.ratio||'r169'));st.setAttribute('role','img');st.setAttribute('aria-label','Prévia animada: '+sc.title);
-  const upd=sc.build(st);c.dataset.t=sc.title;const hd=el('div','xhead'),dc=el('span','chip',Math.round(sc.dur)+' s');hd.append(el('h3',null,LBLF(sc.title)),dc);
+  c.dataset.t=sc.title;const hd=el('div','xhead'),dc=el('span','chip',Math.round(sc.dur)+' s');hd.append(el('h3',null,LBLF(sc.title)),dc);
   const tags=el('div','chips');tags.appendChild(el('span','chip'+(/^Cena /.test(sc.cat||'')?'':' catc'),sc.cat));if(sc.ratio==='r916')tags.appendChild(el('span','chip','9:16'));
   const pr=el('p','prompt xp');pr.textContent=sc.prompt;const cp=el('button','copy','Copiar prompt');cp.type='button';cp.id=gid+'-copy-'+n;
   cp.addEventListener('click',()=>{const done=()=>{cp.textContent='Copiado';setTimeout(()=>cp.textContent='Copiar prompt',1600)};
    const sel=()=>{PDR.open(sc);setTimeout(()=>{const r=document.createRange();r.selectNodeContents(PDR.tx);const g=getSelection();g.removeAllRanges();g.addRange(r)},300)};
    try{navigator.clipboard.writeText(sc.prompt).then(done,sel)}catch(e){sel()}});
-  const vb=el('button','more','Ver prompt');vb.type='button';vb.addEventListener('click',()=>PDR.open(sc));const acts=el('div','pacts');acts.append(cp,vb);c.append(st,hd,tags,pr,acts);xg.appendChild(c);lives.push({sc,upd,bar:null,lab:null});UI.push(()=>{pr.textContent=sc.prompt;dc.textContent=Math.round(sc.dur)+' s';if(PDR.sc===sc)PDR.fill()})})}
+  const vb=el('button','more','Ver prompt');vb.type='button';vb.addEventListener('click',()=>PDR.open(sc));const acts=el('div','pacts');acts.append(cp,vb);c.append(st,hd,tags,pr,acts);xg.appendChild(c);lives.push(lazy(st,sc));UI.push(()=>{pr.textContent=sc.prompt;dc.textContent=Math.round(sc.dur)+' s';if(PDR.sc===sc)PDR.fill()})})}
 const cardH=(bg,cls,w=30,num='4417')=>`<div class="${cls}" style="position:absolute;left:50%;top:50%;width:${w}cqw;height:${w*.63}cqw;margin:${-w*.315}cqw 0 0 ${-w/2}cqw;border-radius:${w*.053}cqw;background:${bg};padding:${w*.066}cqw;display:flex;flex-direction:column;justify-content:space-between;color:#fff;box-shadow:0 1.2cqw 3cqw rgba(0,0,0,.35);overflow:hidden"><div style="width:${w*.15}cqw;height:${w*.11}cqw;border-radius:${w*.023}cqw;background:${SL}"></div><div style="font-weight:700;font-size:${w*.075}cqw;letter-spacing:.12em;white-space:nowrap">•••• ${num}</div></div>`;
 const phoneH=(cls,inner,w=24,style='')=>`<div class="${cls}" style="position:relative;width:${w}cqw;height:${w*1.95}cqw;border-radius:${w*.15}cqw;background:#fff;box-shadow:0 0 0 .7cqw #1B1F2A,0 2.4cqw 5cqw rgba(0,0,60,.2);overflow:hidden;${style}">${inner}</div>`;
 const extras2=[
@@ -3140,10 +3144,10 @@ const btn=document.getElementById('toggle');
 let o=false;try{o=localStorage.getItem('navoff')==='1'}catch(e){}set(o);tg.addEventListener('click',()=>set(!document.body.classList.contains('nav-off')))}
 
 {const tp=document.querySelector('.top');const setH=()=>document.documentElement.style.setProperty('--toph',(getComputedStyle(tp).position==='sticky'?tp.offsetHeight:0)+'px');try{new ResizeObserver(setH).observe(tp)}catch(e){}setH()}
-function draw(now){const el_=(now-t0)/1000;lives.forEach(l=>{if(l.vis&&!l.vis())return;const cyc=l.sc.dur+(l.sc.loop?0:1.2);const t=Math.min(el_%cyc,l.sc.dur);
+function draw(now){const el_=(now-t0)/1000;lives.forEach(l=>{if(!l.on||(l.vis&&!l.vis()))return;const cyc=l.sc.dur+(l.sc.loop?0:1.2);const t=Math.min(el_%cyc,l.sc.dur);
   l.upd(t);if(l.bar){l.bar.style.width=(t/l.sc.dur*100)+'%';l.lab.textContent=t.toFixed(1)+' s / '+l.sc.dur.toFixed(1)+' s'}})}
 function loop(now){if(playing){draw(now);requestAnimationFrame(loop)}}
-if(playing)requestAnimationFrame(loop);else{lives.forEach(l=>{l.upd(l.sc.dur*.999);if(l.bar)l.bar.style.width='100%'});btn.textContent='Rodar prévias'}
+if(playing)requestAnimationFrame(loop);else btn.textContent='Rodar prévias';
 btn.addEventListener('click',()=>{if(playing){playing=false;paused=performance.now();btn.textContent='Rodar prévias'}
   else{playing=true;t0+=performance.now()-(paused||performance.now());btn.textContent='Pausar prévias';requestAnimationFrame(loop)}});
 
@@ -3191,7 +3195,7 @@ addEventListener('hashchange',()=>show(location.hash.slice(1)));try{if(location.
  tabs.forEach(b=>b.addEventListener('click',()=>{if(qi.value){qi.value='';run()}}));
 }
 const setLang=l=>{LANG=l;try{localStorage.setItem('promptLang',l)}catch(e){}document.querySelectorAll('.lng button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.l===l)));UI.forEach(f=>f())};document.querySelectorAll('.lng button').forEach(b=>b.addEventListener('click',()=>setLang(b.dataset.l)));setLang(LANG);
-document.getElementById('reel').addEventListener('change',e=>{REEL=e.target.checked;UI.forEach(f=>f());document.querySelectorAll('.mode').forEach(m=>m.textContent=REEL?'com showreel':'sem showreel');t0=performance.now();if(!playing)lives.forEach(l=>{if(!l.vis||l.vis())l.upd(l.sc.dur*.999)})});
+document.getElementById('reel').addEventListener('change',e=>{REEL=e.target.checked;UI.forEach(f=>f());document.querySelectorAll('.mode').forEach(m=>m.textContent=REEL?'com showreel':'sem showreel');t0=performance.now();if(!playing)lives.forEach(l=>{if(l.on&&(!l.vis||l.vis()))l.upd(l.sc.dur*.999)})});
 </script>
 
 </body>
